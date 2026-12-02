@@ -5,6 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>占いアプリ - 結果</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='uranai.css') }}">
 </head>
 
 <body>
@@ -14,7 +15,7 @@
             {% if name %}
             <p class="uranai_name">{{ name }}さんの運勢</p>
             {% endif %}
-            <p class="uranai_rank">{{ uranai_rank }} / 5</p>
+            <p class="uranai_rank rank_{{ uranai_rank }}">{{ uranai_rank }} / 5</p>
             <h2 class="uranai_message">{{ result_message }}</h2>
         </section>
         <button type="button" onclick="window.history.back(); return false;">戻る</button>
